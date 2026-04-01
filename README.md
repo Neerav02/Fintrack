@@ -92,5 +92,3 @@ npm run preview
 5. **Export Data**: As an Admin, click the "Export CSV" button to download a formatted spreadsheet of the currently filtered transactions.
 
 ---
-
-*Designed and engineered with attention to detail.*
