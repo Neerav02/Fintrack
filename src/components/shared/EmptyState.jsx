@@ -1,0 +1,12 @@
+// ─── Shared: Empty State ──────────────────────────────────────────────────────
+
+export default function EmptyState({ icon, title, description, action }) {
+  return (
+    <div className="empty-state anim-fade-in-up">
+      <div className="empty-state__icon">{icon}</div>
+      <h3 className="empty-state__title">{title}</h3>
+      {description && <p className="empty-state__description">{description}</p>}
+      {action && <div style={{ marginTop: 'var(--space-4)' }}>{action}</div>}
+    </div>
+  );
+}
