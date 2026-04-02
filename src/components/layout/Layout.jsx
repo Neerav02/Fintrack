@@ -4,6 +4,7 @@ import { useState }   from 'react';
 import { Outlet }     from 'react-router-dom';
 import Sidebar        from './Sidebar';
 import Topbar         from './Topbar';
+import FintechBackground from './FintechBackground';
 import { useApp }     from '../../context/AppContext';
 import { CheckCircle, XCircle } from 'lucide-react';
 
@@ -12,7 +13,10 @@ export default function Layout() {
   const { state }                     = useApp();
 
   return (
-    <div className="app-layout">
+    <div className="layout">
+      {/* Dynamic Animated Fintech Background */}
+      <FintechBackground />
+
       <Sidebar
         isOpen={sidebarOpen}
         onClose={() => setSidebarOpen(false)}

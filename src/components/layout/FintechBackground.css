@@ -1,0 +1,103 @@
+.orb-bg-container {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: var(--bg-base);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 2s ease-in-out;
+}
+
+.orb-bg-container.mounted {
+  opacity: 1;
+}
+
+.orb-bg-base {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(197,160,89,0.05) 0%, transparent 80%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.12; /* Much more subtle professional lighting */
+  mix-blend-mode: screen;
+  animation: orbFloat 35s infinite alternate ease-in-out; /* slower */
+}
+
+/* Orb 1 - Burnt Orange */
+.orb-1 {
+  width: 600px;
+  height: 600px;
+  background: var(--color-primary); /* #FF6A00 */
+  top: -100px;
+  left: -100px;
+}
+
+/* Orb 2 - Soft Amber */
+.orb-2 {
+  width: 500px;
+  height: 500px;
+  background: var(--color-accent); /* #FFC857 */
+  bottom: -50px;
+  right: 10%;
+  animation-delay: -5s;
+  animation-duration: 30s;
+}
+
+/* Orb 3 - Coral / Ruby Glow */
+.orb-3 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-danger); /* #FF4D4D */
+  top: 40%;
+  left: 30%;
+  animation-delay: -10s;
+  animation-duration: 35s;
+}
+
+@keyframes orbFloat {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(10vw, 5vh) scale(1.1); }
+  66% { transform: translate(-5vw, 15vh) scale(0.9); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+/* Particles */
+.orb-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #FFC857;
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow: 0 0 8px 2px rgba(255, 200, 87, 0.4);
+  animation: particleDrift linear infinite;
+}
+
+@keyframes particleDrift {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  20% { opacity: 0.3; }
+  80% { opacity: 0.3; }
+  100% { transform: translateY(-30vh) translateX(15vw); opacity: 0; }
+}
+
+/* Subtle Texture Overlay */
+.orb-texture-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.01) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.01) 1px, transparent 1px);
+  background-size: 100px 100px;
+}

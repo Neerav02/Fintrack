@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   ANIMATIONS — FinTrack
+   ANIMATIONS — Avant-Garde Finance
    ═══════════════════════════════════════════════════════ */
 
 /* ── Keyframes ─────────────────────────────────────────── */
@@ -9,22 +9,22 @@
 }
 
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(24px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(40px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 @keyframes fadeInDown {
-  from { opacity: 0; transform: translateY(-16px); }
+  from { opacity: 0; transform: translateY(-40px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes fadeInLeft {
-  from { opacity: 0; transform: translateX(-24px); }
+  from { opacity: 0; transform: translateX(-40px); }
   to   { opacity: 1; transform: translateX(0); }
 }
 
 @keyframes fadeInRight {
-  from { opacity: 0; transform: translateX(24px); }
+  from { opacity: 0; transform: translateX(40px); }
   to   { opacity: 1; transform: translateX(0); }
 }
 
@@ -40,7 +40,7 @@
 
 @keyframes pulse {
   0%, 100% { opacity: 1; }
-  50%       { opacity: 0.5; }
+  50%       { opacity: 0.3; }
 }
 
 @keyframes shimmer {
@@ -53,29 +53,23 @@
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-8px); }
+  0%, 100% { transform: translateY(0px) translateZ(0); }
+  50%       { transform: translateY(-6px) translateZ(0); }
 }
 
 @keyframes glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(108, 99, 255, 0.3); }
-  50%       { box-shadow: 0 0 40px rgba(108, 99, 255, 0.6); }
-}
-
-@keyframes gradientShift {
-  0%   { background-position: 0%   50%; }
-  50%  { background-position: 100% 50%; }
-  100% { background-position: 0%   50%; }
+  0%, 100% { box-shadow: 0 0 0px var(--color-primary); }
+  50%       { box-shadow: 0 0 15px var(--color-primary); }
 }
 
 @keyframes countUp {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: 0; transform: translateY(15px); }
   to   { opacity: 1; transform: translateY(0);    }
 }
 
 @keyframes numberPop {
   0%   { transform: scale(1); }
-  50%  { transform: scale(1.08); }
+  50%  { transform: scale(1.1); color: var(--color-primary); }
   100% { transform: scale(1); }
 }
 
@@ -89,29 +83,29 @@
   50%       { opacity: 0; }
 }
 
-@keyframes ripple {
-  0%   { transform: scale(0); opacity: 0.6; }
-  100% { transform: scale(4); opacity: 0; }
+@keyframes blockReveal {
+  0% { clip-path: inset(100% 0 0 0); }
+  100% { clip-path: inset(0 0 0 0); }
 }
 
 /* ── Animation Utility Classes ─────────────────────────── */
-.anim-fade-in       { animation: fadeIn    0.4s ease forwards; }
-.anim-fade-in-up    { animation: fadeInUp  0.5s ease forwards; }
-.anim-fade-in-down  { animation: fadeInDown 0.4s ease forwards; }
-.anim-fade-in-left  { animation: fadeInLeft 0.5s ease forwards; }
-.anim-fade-in-right { animation: fadeInRight 0.5s ease forwards; }
-.anim-scale-in      { animation: scaleIn   0.3s cubic-bezier(0.34,1.56,0.64,1) forwards; }
-.anim-float         { animation: float     3s ease-in-out infinite; }
-.anim-glow          { animation: glow      2s ease-in-out infinite; }
-.anim-pulse         { animation: pulse     2s ease-in-out infinite; }
-.anim-spin          { animation: spin      1s linear infinite; }
+.anim-fade-in       { animation: fadeIn 0.8s ease-out forwards; }
+.anim-fade-in-up    { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.anim-fade-in-down  { animation: fadeInDown 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.anim-fade-in-left  { animation: fadeInLeft 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.anim-fade-in-right { animation: fadeInRight 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.anim-scale-in      { animation: scaleIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; }
+.anim-float         { animation: float 6s ease-in-out infinite; }
+.anim-glow          { animation: glow 4s ease-in-out infinite; }
+.anim-pulse         { animation: pulse 3s ease-in-out infinite; }
+.anim-spin          { animation: spin 2s linear infinite; }
 
-/* Staggered delays */
-.delay-100 { animation-delay: 100ms; }
-.delay-150 { animation-delay: 150ms; }
-.delay-200 { animation-delay: 200ms; }
-.delay-250 { animation-delay: 250ms; }
-.delay-300 { animation-delay: 300ms; }
+/* Staggered delays - smoother */
+.delay-100 { animation-delay: 150ms; }
+.delay-200 { animation-delay: 300ms; }
+.delay-300 { animation-delay: 450ms; }
+.delay-400 { animation-delay: 600ms; }
+.delay-500 { animation-delay: 750ms; }
 .delay-400 { animation-delay: 400ms; }
 .delay-500 { animation-delay: 500ms; }
 .delay-600 { animation-delay: 600ms; }
@@ -120,8 +114,8 @@
 
 /* Skeleton loader */
 .skeleton {
-  background: linear-gradient(90deg, var(--bg-elevated) 25%, var(--bg-card) 50%, var(--bg-elevated) 75%);
+  background: linear-gradient(90deg, var(--border-default) 25%, var(--border-strong) 50%, var(--border-default) 75%);
   background-size: 200% 100%;
-  animation: shimmer 1.5s infinite;
-  border-radius: var(--radius-md);
+  animation: shimmer 1s infinite linear;
+  border-radius: var(--radius-sm);
 }

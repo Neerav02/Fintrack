@@ -1,18 +1,18 @@
 // ─── Mock Data for FinTrack Finance Dashboard ───────────────────────────────
 
 const categories = [
-  { id: 'food',          label: 'Food & Dining',     color: '#FF6B6B', icon: '🍔' },
-  { id: 'transport',     label: 'Transportation',     color: '#4ECDC4', icon: '🚗' },
-  { id: 'shopping',      label: 'Shopping',           color: '#A78BFA', icon: '🛍️' },
-  { id: 'entertainment', label: 'Entertainment',      color: '#F59E0B', icon: '🎭' },
-  { id: 'utilities',     label: 'Utilities',          color: '#3B82F6', icon: '💡' },
-  { id: 'health',        label: 'Health & Medical',   color: '#22C55E', icon: '🏥' },
-  { id: 'education',     label: 'Education',          color: '#EC4899', icon: '📚' },
-  { id: 'housing',       label: 'Housing & Rent',     color: '#F97316', icon: '🏠' },
-  { id: 'salary',        label: 'Salary',             color: '#10B981', icon: '💼' },
-  { id: 'freelance',     label: 'Freelance',          color: '#14B8A6', icon: '💻' },
-  { id: 'investment',    label: 'Investment Returns', color: '#8B5CF6', icon: '📈' },
-  { id: 'other',         label: 'Other',              color: '#94A3B8', icon: '📦' },
+  { id: 'food',          label: 'Food & Dining',      color: '#A35C58', icon: '🍔' }, /* Rust */
+  { id: 'transport',     label: 'Transportation',     color: '#B0A398', icon: '🚗' }, /* Platinum */
+  { id: 'shopping',      label: 'Shopping',           color: '#C5A059', icon: '🛍️' }, /* Champagne Gold */
+  { id: 'entertainment', label: 'Entertainment',      color: '#C18B5E', icon: '🎭' }, /* Bronze */
+  { id: 'utilities',     label: 'Utilities',          color: '#BFA972', icon: '💡' }, /* Muted Gold */
+  { id: 'health',        label: 'Health & Medical',   color: '#8F8479', icon: '🏥' }, /* Dark Platinum */
+  { id: 'education',     label: 'Education',          color: '#D4AF6A', icon: '📚' }, /* Warm Gold */
+  { id: 'housing',       label: 'Housing & Rent',     color: '#854845', icon: '🏠' }, /* Deep Rust/Rose */
+  { id: 'salary',        label: 'Salary',             color: '#C5A059', icon: '💼' }, /* Champagne Gold */
+  { id: 'freelance',     label: 'Freelance',          color: '#BFA972', icon: '💻' }, /* Muted Gold */
+  { id: 'investment',    label: 'Investment Returns', color: '#B0A398', icon: '📈' }, /* Platinum */
+  { id: 'other',         label: 'Other',              color: '#A6724A', icon: '📦' }, /* Deep Bronze */
 ];
 
 const transactions = [

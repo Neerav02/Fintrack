@@ -41,16 +41,16 @@ export default function BalanceTrendChart() {
         <AreaChart data={monthlyData} margin={{ top: 10, right: 10, left: 0, bottom: 0 }}>
           <defs>
             <linearGradient id="incomeGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%"  stopColor="#10B981" stopOpacity={0.3} />
-              <stop offset="95%" stopColor="#10B981" stopOpacity={0} />
+              <stop offset="5%"  stopColor="var(--color-success)" stopOpacity={0.3} />
+              <stop offset="95%" stopColor="var(--color-success)" stopOpacity={0} />
             </linearGradient>
             <linearGradient id="expenseGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%"  stopColor="#EF4444" stopOpacity={0.25} />
-              <stop offset="95%" stopColor="#EF4444" stopOpacity={0} />
+              <stop offset="5%"  stopColor="var(--color-danger)" stopOpacity={0.25} />
+              <stop offset="95%" stopColor="var(--color-danger)" stopOpacity={0} />
             </linearGradient>
             <linearGradient id="savingsGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="5%"  stopColor="#22C55E" stopOpacity={0.25} />
-              <stop offset="95%" stopColor="#22C55E" stopOpacity={0} />
+              <stop offset="5%"  stopColor="var(--color-warning)" stopOpacity={0.25} />
+              <stop offset="95%" stopColor="var(--color-warning)" stopOpacity={0} />
             </linearGradient>
           </defs>
 
@@ -77,30 +77,30 @@ export default function BalanceTrendChart() {
             type="monotone"
             dataKey="income"
             name="Income"
-            stroke="#10B981"
+            stroke="var(--color-success)"
             strokeWidth={2.5}
             fill="url(#incomeGrad)"
-            dot={{ r: 4, fill: '#10B981', strokeWidth: 2, stroke: 'var(--bg-base)' }}
+            dot={{ r: 4, fill: 'var(--color-success)', strokeWidth: 2, stroke: 'var(--bg-base)' }}
             activeDot={{ r: 6 }}
           />
           <Area
             type="monotone"
             dataKey="expenses"
             name="Expenses"
-            stroke="#EF4444"
+            stroke="var(--color-danger)"
             strokeWidth={2.5}
             fill="url(#expenseGrad)"
-            dot={{ r: 4, fill: '#EF4444', strokeWidth: 2, stroke: 'var(--bg-base)' }}
+            dot={{ r: 4, fill: 'var(--color-danger)', strokeWidth: 2, stroke: 'var(--bg-base)' }}
             activeDot={{ r: 6 }}
           />
           <Area
             type="monotone"
             dataKey="savings"
             name="Savings"
-            stroke="#22C55E"
+            stroke="var(--color-warning)"
             strokeWidth={2.5}
             fill="url(#savingsGrad)"
-            dot={{ r: 4, fill: '#22C55E', strokeWidth: 2, stroke: 'var(--bg-base)' }}
+            dot={{ r: 4, fill: 'var(--color-warning)', strokeWidth: 2, stroke: 'var(--bg-base)' }}
             activeDot={{ r: 6 }}
           />
         </AreaChart>

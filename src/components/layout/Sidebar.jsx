@@ -1,12 +1,12 @@
 // ─── Sidebar Component ────────────────────────────────────────────────────────
 
-import { NavLink }       from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import { LayoutDashboard, Receipt, TrendingUp, X, Wallet } from 'lucide-react';
 
 const navItems = [
-  { to: '/',             icon: LayoutDashboard, label: 'Dashboard',    badge: null },
-  { to: '/transactions', icon: Receipt,          label: 'Transactions', badge: null },
-  { to: '/insights',     icon: TrendingUp,       label: 'Insights',     badge: null },
+  { to: '/', icon: LayoutDashboard, label: 'Dashboard', badge: null },
+  { to: '/transactions', icon: Receipt, label: 'Transactions', badge: null },
+  { to: '/insights', icon: TrendingUp, label: 'Insights', badge: null },
 ];
 
 export default function Sidebar({ isOpen, onClose }) {
@@ -58,16 +58,6 @@ export default function Sidebar({ isOpen, onClose }) {
           ))}
         </nav>
 
-        {/* Footer */}
-        <div className="sidebar__footer">
-          <div className="nav-item" style={{ cursor: 'default', opacity: 0.6 }}>
-            <span className="nav-item__icon"><Wallet size={18} /></span>
-            <div>
-              <div style={{ fontSize: 'var(--text-sm)', fontWeight: 600, color: 'var(--text-primary)' }}>Finance Dashboard</div>
-              <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)' }}>v1.0.0</div>
-            </div>
-          </div>
-        </div>
       </aside>
     </>
   );
